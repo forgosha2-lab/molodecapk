@@ -1,73 +1,168 @@
-# React + TypeScript + Vite
+# 🎴 Дурак Онлайн
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Веб-версия классической русской карточной игры "Дурак", созданная на основе популярного приложения RST Games (com.rstgames.durak).
 
-Currently, two official plugins are available:
+![Дурак Онлайн](https://img.shields.io/badge/Игра-Дурак-green?style=for-the-badge)
+![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)
+![Vite](https://img.shields.io/badge/Vite-7-purple?style=for-the-badge&logo=vite)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎮 О игре
 
-## React Compiler
+**Дурак** - самая популярная карточная игра в России и странах СНГ. Цель игры - избавиться от всех карт. Последний игрок с картами на руках становится "дураком" и проигрывает.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Реализованные функции
 
-## Expanding the ESLint configuration
+### 🎯 Игровая механика
+- ✅ Полная логика игры "Подкидной дурак"
+- ✅ Поддержка колод: **24, 36 или 52 карты**
+- ✅ Игра на **2-4 игрока**
+- ✅ Система козырей
+- ✅ Атака, защита и подкидывание карт
+- ✅ Автоматическая раздача и добор карт
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 🤖 ИИ соперники
+- **Легкая сложность**: случайные ходы, подходит для новичков
+- **Средняя сложность**: базовая стратегия, экономия козырей
+- **Сложная сложность**: продвинутая тактика, оценка ситуации
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 🎨 Дизайн и интерфейс
+- 🟢 Красивый зеленый игровой стол
+- ✨ Плавные анимации раздачи и ходов
+- 💡 Подсветка доступных действий
+- 📱 Адаптивный дизайн для разных экранов
+- 🎭 Интуитивный интерфейс
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🚀 Быстрый старт
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Запуск в Replit
+Игра уже настроена и готова к запуску! Просто нажмите кнопку **Run** или используйте:
+
+```bash
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Игра откроется автоматически в браузере.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Локальная установка
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+# Клонировать репозиторий
+git clone <your-repo-url>
+
+# Установить зависимости
+npm install
+
+# Запустить dev сервер
+npm run dev
+
+# Открыть http://localhost:5000
 ```
+
+### Сборка для продакшена
+
+```bash
+npm run build
+```
+
+Собранные файлы появятся в папке `dist/`
+
+## 📖 Как играть
+
+### Начало игры
+1. Выберите тип колоды (24, 36 или 52 карты)
+2. Выберите количество игроков (2-4)
+3. Выберите сложность ИИ
+4. Нажмите **"Начать игру"**
+
+### Во время игры
+
+#### 🎯 Когда вы атакуете:
+- Кликайте на свои карты чтобы положить их на стол
+- Можно подкидывать карты того же достоинства что уже на столе
+- Максимум 6 карт или по количеству карт у защитника
+
+#### 🛡️ Когда вы защищаетесь:
+1. Выберите карту из руки
+2. Кликните на атакующую карту которую хотите отбить
+3. Карта должна быть старше или быть козырем
+
+#### ⚡ Действия:
+- **Взять карты**: если не можете отбиться
+- **Бито**: когда отбили все карты и готовы завершить ход
+- **В меню**: вернуться в главное меню
+
+## 🎲 Правила игры
+
+### Основные правила
+- 🎯 **Цель**: избавиться от всех карт первым
+- 👤 **Дурак**: последний игрок с картами проигрывает
+- 🃏 **Козыри**: бьют любые некозырные карты
+- 📊 **Старшинство**: 6 < 7 < 8 < 9 < 10 < В < Д < К < Т
+- 🔢 **Лимит**: максимум 6 карт на столе
+
+### Как бить карты
+1. Картой той же масти, но большего достоинства
+2. Козырем (если атакующая карта не козырь)
+3. Старшим козырем (если атакующая карта - козырь)
+
+### Подкидывание
+Можно подкидывать карты того же достоинства (ранга), что уже есть на столе
+
+## 🛠️ Технологии
+
+- **Frontend**: React 18 + TypeScript
+- **Build Tool**: Vite 7
+- **Стилизация**: CSS3 с анимациями
+- **Игровой движок**: Собственная реализация
+- **ИИ**: Эвристические алгоритмы
+
+## 📁 Структура проекта
+
+```
+durak-online/
+├── src/
+│   ├── components/       # React компоненты
+│   │   ├── Card.tsx      # Компонент карты
+│   │   ├── MainMenu.tsx  # Главное меню
+│   │   └── GameTable.tsx # Игровой стол
+│   ├── engine/           # Игровая логика
+│   │   ├── deck.ts       # Колода и карты
+│   │   ├── gameEngine.ts # Правила игры
+│   │   └── ai.ts         # ИИ соперников
+│   ├── types/            # TypeScript типы
+│   │   └── game.ts       # Игровые типы
+│   ├── styles/           # Стили
+│   │   └── Game.css      # Основные стили
+│   └── App.tsx           # Главный компонент
+├── public/               # Статические файлы
+└── index.html           # HTML шаблон
+```
+
+## 🎯 Возможные улучшения
+
+### В будущих версиях можно добавить:
+- 🎵 Звуковые эффекты
+- 🌐 Онлайн мультиплеер
+- 📊 Статистика игр
+- 🏆 Система рейтингов
+- 💾 Сохранение прогресса
+- 🎨 Разные темы оформления
+- 🃏 Дополнительные варианты правил
+- ⏱️ Подкидывание после "взять карты" (для полной реализации подкидного дурака)
+
+## 📝 Лицензия
+
+MIT License - используйте свободно для личных и коммерческих проектов
+
+## 🤝 Вклад
+
+Ваши предложения и улучшения приветствуются! Создавайте Issues и Pull Requests.
+
+## 👨‍💻 Автор
+
+Создано с ❤️ для любителей классической карточной игры
+
+---
+
+**Приятной игры! 🎴🎮**
