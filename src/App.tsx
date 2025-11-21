@@ -10,7 +10,6 @@ function App() {
 
   const handleStartGame = (settings: GameSettings) => {
     const newGame = initializeGame(settings);
-    newGame.difficulty = settings.difficulty;
     setGameState(newGame);
   };
 

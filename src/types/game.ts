@@ -20,6 +20,18 @@ export interface AttackDefensePair {
   defenseCard?: Card;
 }
 
+export type GameMode = 'подкидной' | 'соседи' | 'переводной' | 'все' | 'классика' | 'честная' | 'ничья';
+export type Speed = 'slow' | 'medium' | 'fast';
+
+export interface GameSettings {
+  deckType: 24 | 36 | 52;
+  playerCount: 2 | 3 | 4 | 5 | 6;
+  stake: number;
+  speed: Speed;
+  modes: GameMode[];
+  isPrivate: boolean;
+}
+
 export interface GameState {
   players: Player[];
   deck: Card[];
@@ -27,15 +39,20 @@ export interface GameState {
   currentAttacker: number;
   currentDefender: number;
   table: AttackDefensePair[];
-  gamePhase: 'setup' | 'attacking' | 'defending' | 'throwing' | 'resolving' | 'finished';
+  gamePhase: 'setup' | 'attacking' | 'defending' | 'throwing' | 'waiting_for_defender_confirm' | 'resolving' | 'finished';
   winner: number | null;
   losers: number[];
   deckSize: number;
-  difficulty?: 'easy' | 'medium' | 'hard';
+  settings: GameSettings;
+  stake: number;
+  money: number;
 }
 
-export interface GameSettings {
-  deckType: 24 | 36 | 52;
-  playerCount: number;
-  difficulty: 'easy' | 'medium' | 'hard';
+export interface OpenGame {
+  id: string;
+  stake: string;
+  players: string;
+  creator: string;
+  deckType: number;
+  modes: GameMode[];
 }

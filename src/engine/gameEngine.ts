@@ -38,7 +38,10 @@ export function initializeGame(settings: GameSettings): GameState {
     gamePhase: 'attacking',
     winner: null,
     losers: [],
-    deckSize: settings.deckType
+    deckSize: settings.deckType,
+    settings,
+    stake: settings.stake,
+    money: 10000
   };
 }
 
@@ -87,7 +90,12 @@ export function attackWithCard(state: GameState, card: Card): GameState {
   
   attacker.cards = attacker.cards.filter(c => c.id !== card.id);
   newState.table.push({ attackCard: card });
-  newState.gamePhase = 'defending';
+  
+  if (state.gamePhase === 'waiting_for_defender_confirm') {
+    newState.gamePhase = 'throwing';
+  } else {
+    newState.gamePhase = 'defending';
+  }
   
   return newState;
 }
@@ -108,7 +116,7 @@ export function defendWithCard(state: GameState, defenseCard: Card, attackCardIn
   
   const allDefended = newState.table.every(pair => pair.defenseCard !== undefined);
   if (allDefended) {
-    newState.gamePhase = 'throwing';
+    newState.gamePhase = 'waiting_for_defender_confirm';
   }
   
   return newState;
