@@ -1,0 +1,34 @@
+.private-games-screen {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #2c3e50 0%, #1a2633 100%);
+  padding-bottom: 80px;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 32px;
+  text-align: center;
+}
+
+.empty-icon {
+  font-size: 80px;
+  margin-bottom: 24px;
+  opacity: 0.6;
+}
+
+.empty-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: white;
+  margin: 0 0 12px 0;
+}
+
+.empty-text {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.5;
+  max-width: 300px;
+}

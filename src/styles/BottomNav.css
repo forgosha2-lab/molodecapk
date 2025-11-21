@@ -1,0 +1,61 @@
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  background: linear-gradient(to bottom, #f5f5f5, #e8e8e8);
+  border-top: 1px solid #ccc;
+  height: 65px;
+  z-index: 1000;
+}
+
+.nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.nav-item:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.nav-item.active {
+  background: #d0d0d0;
+}
+
+.nav-item.active::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #c41e3a;
+}
+
+.nav-icon {
+  font-size: 24px;
+  margin-bottom: 4px;
+  color: #666;
+}
+
+.nav-item.active .nav-icon {
+  color: #c41e3a;
+}
+
+.nav-label {
+  font-size: 11px;
+  color: #666;
+  font-weight: 500;
+}
+
+.nav-item.active .nav-label {
+  color: #c41e3a;
+  font-weight: 600;
+}

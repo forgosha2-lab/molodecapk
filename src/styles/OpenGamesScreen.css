@@ -1,0 +1,177 @@
+.open-games-screen {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #2c3e50 0%, #1a2633 100%);
+  padding-bottom: 80px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+}
+
+.refresh-button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.filter-toggle {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  font-style: italic;
+}
+
+.filter-arrow {
+  font-size: 12px;
+}
+
+.filter-panel {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.filter-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  color: white;
+  font-size: 14px;
+}
+
+.filter-label {
+  font-weight: 500;
+}
+
+.filter-value {
+  font-size: 16px;
+}
+
+.games-list {
+  padding: 8px;
+}
+
+.game-card {
+  background: linear-gradient(135deg, #34495e 0%, #2c3e50 100%);
+  border-radius: 8px;
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.game-card:hover {
+  transform: translateX(4px);
+  background: linear-gradient(135deg, #3d5a73 0%, #2f4454 100%);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.game-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 80px;
+}
+
+.game-stake {
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.stake-icon {
+  font-size: 14px;
+}
+
+.game-players {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.game-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 100px;
+}
+
+.game-deck {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+}
+
+.game-modes {
+  display: flex;
+  gap: 4px;
+}
+
+.mode-icon-small {
+  font-size: 14px;
+}
+
+.game-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+}
+
+.game-creator {
+  font-size: 13px;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.game-sep {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.game-arrow {
+  color: white;
+  font-size: 18px;
+  opacity: 0.7;
+}
