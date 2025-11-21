@@ -1,8 +1,11 @@
 .open-games-screen {
   min-height: 100vh;
+  max-height: 100vh;
   background: linear-gradient(180deg, #34495e 0%, #2c3e50 100%);
-  padding-bottom: 80px;
   color: white;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
 }
 
 .header {
@@ -50,29 +53,143 @@
 }
 
 .filter-panel {
-  background: rgba(0, 0, 0, 0.2);
-  padding: 12px 16px;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 16px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.filter-row {
+.filter-section-lobby {
+  margin-bottom: 16px;
+}
+
+.stake-range-display-lobby {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+}
+
+.money-icon-lobby {
+  font-size: 18px;
+}
+
+.slider-wrapper-lobby {
+  position: relative;
+  height: 8px;
+  margin: 12px 0;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+.slider-fill-range {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  background: #d32f2f;
+  border-radius: 4px;
+  pointer-events: none;
+  transition: all 0.1s ease;
+}
+
+.stake-slider-lobby {
+  position: absolute;
+  width: 100%;
+  height: 8px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  border-radius: 4px;
+  outline: none;
+  cursor: pointer;
+  pointer-events: none;
+}
+
+.stake-slider-lobby::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  border: 3px solid #d32f2f;
+  pointer-events: auto;
+}
+
+.stake-slider-lobby::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  border: 3px solid #d32f2f;
+  pointer-events: auto;
+}
+
+.stake-slider-min-lobby {
+  z-index: 2;
+}
+
+.stake-slider-max-lobby {
+  z-index: 3;
+}
+
+.stake-scale-lobby {
   display: flex;
   justify-content: space-between;
-  padding: 8px 0;
-  color: white;
-  font-size: 14px;
+  margin-top: 12px;
 }
 
-.filter-label {
-  font-weight: 500;
+.scale-label-lobby {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+  flex: 1;
 }
 
-.filter-value {
-  font-size: 16px;
+.filter-icons-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.filter-icon-item {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 6px 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+
+.create-game-btn-lobby {
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #2c3e50;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.create-game-btn-lobby:hover {
+  background: white;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
 }
 
 .games-list {
   padding: 8px;
+  flex: 1;
+  overflow-y: auto;
 }
 
 .game-card {

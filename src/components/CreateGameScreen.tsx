@@ -11,10 +11,10 @@ const STAKE_VALUES = [100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 1000
 
 export function CreateGameScreen({ onStartGame }: CreateGameScreenProps) {
   const { setScreen, balance } = useAppStore();
-  const [stakeRange, setStakeRange] = useState<[number, number]>([0, 2]);
-  const [selectedPlayers, setSelectedPlayers] = useState<number[]>([4]);
-  const [selectedDecks, setSelectedDecks] = useState<number[]>([36]);
-  const [speed, setSpeed] = useState<'slow' | 'medium' | 'fast'>('fast');
+  const [stakeIndex, setStakeIndex] = useState(0);
+  const [selectedPlayer, setSelectedPlayer] = useState(4);
+  const [selectedDeck, setSelectedDeck] = useState(36);
+  const [speed, setSpeed] = useState<'slow' | 'fast'>('fast');
   const [selectedModes, setSelectedModes] = useState<GameMode[]>(['подкидной', 'соседи', 'классика']);
   const [isPrivate, setIsPrivate] = useState(false);
 
@@ -28,41 +28,66 @@ export function CreateGameScreen({ onStartGame }: CreateGameScreenProps) {
     return `${value}`;
   };
 
-  const togglePlayer = (count: number) => {
-    if (selectedPlayers.includes(count)) {
-      if (selectedPlayers.length > 1) {
-        setSelectedPlayers(selectedPlayers.filter(p => p !== count));
-      }
-    } else {
-      setSelectedPlayers([...selectedPlayers, count]);
-    }
+  const selectPlayer = (count: number) => {
+    setSelectedPlayer(count);
   };
 
-  const toggleDeck = (deck: number) => {
-    if (selectedDecks.includes(deck)) {
-      if (selectedDecks.length > 1) {
-        setSelectedDecks(selectedDecks.filter(d => d !== deck));
-      }
-    } else {
-      setSelectedDecks([...selectedDecks, deck]);
-    }
+  const selectDeck = (deck: number) => {
+    setSelectedDeck(deck);
   };
 
   const toggleMode = (mode: GameMode) => {
     if (selectedModes.includes(mode)) {
+      // Пытаемся снять выбор с режима
       if (selectedModes.length > 1) {
-        setSelectedModes(selectedModes.filter(m => m !== mode));
+        let newModes = selectedModes.filter(m => m !== mode);
+        
+        // Если снимаем "соседи", автоматически добавляем "все" если его нет
+        if (mode === 'соседи' && !newModes.includes('все')) {
+          newModes.push('все');
+        }
+        // Если снимаем "все", автоматически добавляем "соседи" если его нет
+        else if (mode === 'все' && !newModes.includes('соседи')) {
+          newModes.push('соседи');
+        }
+        
+        // Если снимаем "подкидной", автоматически добавляем "переводной" если его нет
+        if (mode === 'подкидной' && !newModes.includes('переводной')) {
+          newModes.push('переводной');
+        }
+        // Если снимаем "переводной", автоматически добавляем "подкидной" если его нет
+        else if (mode === 'переводной' && !newModes.includes('подкидной')) {
+          newModes.push('подкидной');
+        }
+        
+        setSelectedModes(newModes);
       }
     } else {
-      setSelectedModes([...selectedModes, mode]);
+      // Добавляем режим
+      let newModes = [...selectedModes, mode];
+      
+      // Правила взаимоисключения режимов
+      if (mode === 'соседи') {
+        newModes = newModes.filter(m => m !== 'все');
+      } else if (mode === 'все') {
+        newModes = newModes.filter(m => m !== 'соседи');
+      }
+      
+      if (mode === 'подкидной') {
+        newModes = newModes.filter(m => m !== 'переводной');
+      } else if (mode === 'переводной') {
+        newModes = newModes.filter(m => m !== 'подкидной');
+      }
+      
+      setSelectedModes(newModes);
     }
   };
 
   const handleCreate = () => {
     onStartGame({
-      deckType: selectedDecks[0] as 24 | 36 | 52,
-      playerCount: selectedPlayers[0] as 2 | 3 | 4 | 5 | 6,
-      stake: STAKE_VALUES[stakeRange[0]],
+      deckType: selectedDeck as 24 | 36 | 52,
+      playerCount: selectedPlayer as 2 | 3 | 4 | 5 | 6,
+      stake: STAKE_VALUES[stakeIndex],
       speed,
       modes: selectedModes,
       isPrivate
@@ -82,34 +107,22 @@ export function CreateGameScreen({ onStartGame }: CreateGameScreenProps) {
       <div className="filters-content">
         <div className="filter-section">
           <h3 className="filter-title">Ставка</h3>
-          <div className="stake-range-container">
-            <div className="stake-range-display">
-              <span className="stake-min">{formatStake(STAKE_VALUES[stakeRange[0]])}</span>
-              <span className="stake-separator">-</span>
-              <span className="stake-max">{formatStake(STAKE_VALUES[stakeRange[1]])}</span>
+          <div className="stake-container">
+            <div className="stake-display">{formatStake(STAKE_VALUES[stakeIndex])}</div>
+            <div className="slider-wrapper">
+              <div 
+                className="slider-fill" 
+                style={{ width: `${(stakeIndex / (STAKE_VALUES.length - 1)) * 100}%` }}
+              />
+              <input
+                type="range"
+                min="0"
+                max={STAKE_VALUES.length - 1}
+                value={stakeIndex}
+                onChange={(e) => setStakeIndex(Number(e.target.value))}
+                className="stake-slider"
+              />
             </div>
-            <input
-              type="range"
-              min="0"
-              max={STAKE_VALUES.length - 1}
-              value={stakeRange[0]}
-              onChange={(e) => {
-                const val = Number(e.target.value);
-                setStakeRange([val, Math.max(val, stakeRange[1])]);
-              }}
-              className="stake-slider stake-slider-min"
-            />
-            <input
-              type="range"
-              min="0"
-              max={STAKE_VALUES.length - 1}
-              value={stakeRange[1]}
-              onChange={(e) => {
-                const val = Number(e.target.value);
-                setStakeRange([Math.min(val, stakeRange[0]), val]);
-              }}
-              className="stake-slider stake-slider-max"
-            />
             <div className="stake-scale">
               {['100', '250', '500', '1K', '2.5K', '5K', '10K', '25K', '50K', '100K', '250K', '500K', '1M', '2.5M', '5M', '10M'].map((label, i) => (
                 <span key={i} className="scale-label">{label}</span>
@@ -124,11 +137,11 @@ export function CreateGameScreen({ onStartGame }: CreateGameScreenProps) {
             {[2, 3, 4, 5, 6].map(count => (
               <button
                 key={count}
-                className={`filter-chip ${selectedPlayers.includes(count) ? 'selected' : ''}`}
-                onClick={() => togglePlayer(count)}
+                className={`filter-chip ${selectedPlayer === count ? 'selected' : ''}`}
+                onClick={() => selectPlayer(count)}
               >
                 {count}
-                {selectedPlayers.includes(count) && <span className="check-mark">✓</span>}
+                {selectedPlayer === count && <span className="check-mark">✓</span>}
               </button>
             ))}
           </div>
@@ -140,11 +153,11 @@ export function CreateGameScreen({ onStartGame }: CreateGameScreenProps) {
             {[24, 36, 52].map(deck => (
               <button
                 key={deck}
-                className={`filter-chip ${selectedDecks.includes(deck) ? 'selected' : ''}`}
-                onClick={() => toggleDeck(deck)}
+                className={`filter-chip ${selectedDeck === deck ? 'selected' : ''}`}
+                onClick={() => selectDeck(deck)}
               >
                 {deck}
-                {selectedDecks.includes(deck) && <span className="check-mark">✓</span>}
+                {selectedDeck === deck && <span className="check-mark">✓</span>}
               </button>
             ))}
           </div>
@@ -154,18 +167,18 @@ export function CreateGameScreen({ onStartGame }: CreateGameScreenProps) {
           <h3 className="filter-title">Скорость</h3>
           <div className="filter-chips">
             <button
-              className={`filter-chip ${speed === 'slow' ? 'selected' : ''}`}
-              onClick={() => setSpeed('slow')}
+              className={`filter-chip speed-chip ${speed === 'fast' ? 'selected' : ''}`}
+              onClick={() => setSpeed('fast')}
             >
               ▶♥
-              {speed === 'slow' && <span className="check-mark">✓</span>}
+              {speed === 'fast' && <span className="check-mark">✓</span>}
             </button>
             <button
-              className={`filter-chip ${speed === 'medium' ? 'selected' : ''}`}
-              onClick={() => setSpeed('medium')}
+              className={`filter-chip speed-chip ${speed === 'slow' ? 'selected' : ''}`}
+              onClick={() => setSpeed('slow')}
             >
               ▶▶♥
-              {speed === 'medium' && <span className="check-mark">✓</span>}
+              {speed === 'slow' && <span className="check-mark">✓</span>}
             </button>
           </div>
         </div>

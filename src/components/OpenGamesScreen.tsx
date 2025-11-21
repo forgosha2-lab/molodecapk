@@ -1,10 +1,13 @@
 import { useState } from 'react';
+import { useAppStore } from '../store/useAppStore';
 import type { OpenGame, GameMode } from '../types/game';
 import '../styles/OpenGamesScreen.css';
 
 interface OpenGamesScreenProps {
   onJoinGame: (gameId: string) => void;
 }
+
+const STAKE_VALUES = [100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000, 500000, 1000000, 2500000, 5000000, 10000000];
 
 const MOCK_GAMES: OpenGame[] = [
   { id: '1', stake: '1M', players: '2/3', creator: '***', deckType: 36, modes: ['соседи', 'переводной', 'все', 'классика', 'честная'] },
@@ -21,7 +24,9 @@ const MOCK_GAMES: OpenGame[] = [
 ];
 
 export function OpenGamesScreen({ onJoinGame }: OpenGamesScreenProps) {
-  const [filterExpanded, setFilterExpanded] = useState(false);
+  const { setScreen } = useAppStore();
+  const [filterExpanded, setFilterExpanded] = useState(true);
+  const [stakeRange, setStakeRange] = useState<[number, number]>([0, STAKE_VALUES.length - 1]);
 
   const getModeIcon = (mode: GameMode): string => {
     const icons: Record<GameMode, string> = {
@@ -35,6 +40,12 @@ export function OpenGamesScreen({ onJoinGame }: OpenGamesScreenProps) {
       'шулера': '🎩'
     };
     return icons[mode] || '?';
+  };
+
+  const formatStake = (value: number): string => {
+    if (value >= 1000000) return `${value / 1000000}M`;
+    if (value >= 1000) return `${value / 1000}K`;
+    return `${value}`;
   };
 
   return (
@@ -54,13 +65,62 @@ export function OpenGamesScreen({ onJoinGame }: OpenGamesScreenProps) {
 
       {filterExpanded && (
         <div className="filter-panel">
-          <div className="filter-row">
-            <span className="filter-label">100 - 10M</span>
-            <span className="filter-value">💵</span>
+          <div className="filter-section-lobby">
+            <div className="stake-range-display-lobby">
+              {formatStake(STAKE_VALUES[stakeRange[0]])} - {formatStake(STAKE_VALUES[stakeRange[1]])} <span className="money-icon-lobby">💵</span>
+            </div>
+            <div className="slider-wrapper-lobby">
+              <div 
+                className="slider-fill-range" 
+                style={{ 
+                  left: `${(stakeRange[0] / (STAKE_VALUES.length - 1)) * 100}%`,
+                  width: `${((stakeRange[1] - stakeRange[0]) / (STAKE_VALUES.length - 1)) * 100}%` 
+                }}
+              />
+              <input
+                type="range"
+                min="0"
+                max={STAKE_VALUES.length - 1}
+                value={stakeRange[0]}
+                onChange={(e) => {
+                  const val = Number(e.target.value);
+                  if (val > stakeRange[1]) {
+                    setStakeRange([stakeRange[1], val]);
+                  } else {
+                    setStakeRange([val, stakeRange[1]]);
+                  }
+                }}
+                className="stake-slider-lobby stake-slider-min-lobby"
+              />
+              <input
+                type="range"
+                min="0"
+                max={STAKE_VALUES.length - 1}
+                value={stakeRange[1]}
+                onChange={(e) => {
+                  const val = Number(e.target.value);
+                  if (val < stakeRange[0]) {
+                    setStakeRange([val, stakeRange[0]]);
+                  } else {
+                    setStakeRange([stakeRange[0], val]);
+                  }
+                }}
+                className="stake-slider-lobby stake-slider-max-lobby"
+              />
+            </div>
+            <div className="stake-scale-lobby">
+              {['100', '250', '500', '1K', '2.5K', '5K', '10K', '25K', '50K', '100K', '250K', '500K', '1M', '2.5M', '5M', '10M'].map((label, i) => (
+                <span key={i} className="scale-label-lobby">{label}</span>
+              ))}
+            </div>
           </div>
-          <div className="filter-row">
-            <span className="filter-label">2,3,4,5,6</span>
-            <span className="filter-value">👥</span>
+          <div className="filter-icons-row">
+            <span className="filter-icon-item">📋⇄✕🃏</span>
+            <span className="filter-icon-item">24 36 52</span>
+            <span className="filter-icon-item">2,3,4,5,6 👥</span>
+            <button className="create-game-btn-lobby" onClick={() => setScreen('create-game')}>
+              Создать игру
+            </button>
           </div>
         </div>
       )}

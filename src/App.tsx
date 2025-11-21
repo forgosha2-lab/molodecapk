@@ -1,11 +1,8 @@
 import { useState } from 'react';
 import type { GameState, GameSettings } from './types/game';
 import { useAppStore } from './store/useAppStore';
-import { BottomNav } from './components/BottomNav';
 import { CreateGameScreen } from './components/CreateGameScreen';
 import { OpenGamesScreen } from './components/OpenGamesScreen';
-import { ProfileScreen } from './components/ProfileScreen';
-import { PrivateGamesScreen } from './components/PrivateGamesScreen';
 import { GameTable } from './components/GameTable';
 import { initializeGame } from './engine/gameEngine';
 import './styles/Game.css';
@@ -35,11 +32,8 @@ function App() {
         <GameTable initialState={gameState} onBackToMenu={handleBackToMenu} />
       ) : (
         <>
-          {currentScreen === 'profile' && <ProfileScreen />}
           {currentScreen === 'open-games' && <OpenGamesScreen onJoinGame={handleJoinGame} />}
-          {currentScreen === 'private-games' && <PrivateGamesScreen />}
           {currentScreen === 'create-game' && <CreateGameScreen onStartGame={handleStartGame} />}
-          <BottomNav />
         </>
       )}
     </div>
