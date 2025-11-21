@@ -31,7 +31,8 @@ export function OpenGamesScreen({ onJoinGame }: OpenGamesScreenProps) {
       'все': '✕',
       'классика': '🃏',
       'честная': '🤝',
-      'ничья': '⚊'
+      'ничья': '⚊',
+      'шулера': '🎩'
     };
     return icons[mode] || '?';
   };

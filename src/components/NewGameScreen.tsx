@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { PlayingCard } from './PlayingCard';
+import { MoneyAnimation } from './MoneyAnimation';
 import { useAppStore } from '../store/useAppStore';
 import type { GameState, Card as CardType } from '../types/game';
 import '../styles/NewGameScreen.css';
@@ -26,11 +27,29 @@ export function NewGameScreen({ gameState, onCardPlay, onTakeCards, onBeat, onRe
   const isPlayerTurn = gameState.currentAttacker === 0 || gameState.currentDefender === 0;
   const canBeat = gameState.gamePhase === 'waiting_for_defender_confirm' && gameState.currentDefender === 0;
   const canTake = gameState.gamePhase === 'defending' && gameState.currentDefender === 0 && gameState.table.length > 0;
+  const canReady = gameState.gamePhase === 'waiting_for_defender_confirm' && gameState.currentAttacker === 0;
 
   const handleCardClick = (card: CardType) => {
     if (isPlayerTurn) {
       onCardPlay(card);
       setSelectedCard(null);
+      
+      setMoneyAmount(Math.random() > 0.5 ? 480 : -500);
+      setShowMoneyAnimation(true);
+      setTimeout(() => setShowMoneyAnimation(false), 2000);
+    }
+  };
+
+  const handleCardDragEnd = (card: CardType) => (event: MouseEvent | TouchEvent | PointerEvent, info: { point: { x: number; y: number } }) => {
+    const isInTableArea = info.point.y > window.innerHeight * 0.25 && info.point.y < window.innerHeight * 0.6;
+    
+    if (isPlayerTurn && isInTableArea) {
+      onCardPlay(card);
+      setSelectedCard(null);
+      
+      setMoneyAmount(Math.random() > 0.5 ? 480 : -500);
+      setShowMoneyAnimation(true);
+      setTimeout(() => setShowMoneyAnimation(false), 2000);
     }
   };
 
@@ -128,7 +147,7 @@ export function NewGameScreen({ gameState, onCardPlay, onTakeCards, onBeat, onRe
               Беру
             </motion.button>
           )}
-          {gameState.gamePhase === 'waiting_for_defender_confirm' && gameState.currentAttacker === 0 && (
+          {canReady && (
             <motion.button
               className="game-action-btn ready-btn"
               onClick={onReady}
@@ -148,13 +167,14 @@ export function NewGameScreen({ gameState, onCardPlay, onTakeCards, onBeat, onRe
               draggable={isPlayerTurn}
               selected={selectedCard?.id === card.id}
               onClick={() => handleCardClick(card)}
+              onDragEnd={handleCardDragEnd(card)}
               initial={{ y: 100, opacity: 0 }}
               animate={{ 
                 y: 0, 
-                opacity: 1,
-                x: (index - player.cards.length / 2) * 50
+                opacity: 1
               }}
               transition={{ delay: index * 0.05 }}
+              style={{ zIndex: selectedCard?.id === card.id ? 100 : index }}
             />
           ))}
         </div>
@@ -166,21 +186,11 @@ export function NewGameScreen({ gameState, onCardPlay, onTakeCards, onBeat, onRe
         </div>
       </div>
 
-      <AnimatePresence>
-        {showMoneyAnimation && (
-          <motion.div
-            className="money-win-animation"
-            initial={{ scale: 0, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            exit={{ scale: 0, opacity: 0 }}
-            transition={{ duration: 0.5 }}
-          >
-            <div className="money-bill-display">
-              <div className="money-text">{moneyAmount > 0 ? '+' : ''}{moneyAmount}</div>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      <MoneyAnimation
+        amount={moneyAmount}
+        show={showMoneyAnimation}
+        onComplete={() => setShowMoneyAnimation(false)}
+      />
     </div>
   );
 }

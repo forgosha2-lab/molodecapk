@@ -165,10 +165,22 @@
 
 .beat-btn {
   background: white;
+  color: #d32f2f;
+}
+
+.beat-btn:hover {
+  background: #fff8f8;
+  transform: scale(1.05);
 }
 
 .take-btn {
   background: white;
+  color: #d32f2f;
+}
+
+.take-btn:hover {
+  background: #fff8f8;
+  transform: scale(1.05);
 }
 
 .ready-btn {
@@ -176,14 +188,26 @@
   color: #4caf50;
 }
 
+.ready-btn:hover {
+  background: #f8fff8;
+  transform: scale(1.05);
+}
+
 .player-hand {
   display: flex;
-  gap: -40px;
   position: relative;
   justify-content: center;
   padding: 0 20px;
   min-height: 200px;
   align-items: flex-end;
+}
+
+.player-hand > * {
+  margin-left: -40px;
+}
+
+.player-hand > *:first-child {
+  margin-left: 0;
 }
 
 .game-info-bar {
@@ -222,6 +246,15 @@
 }
 
 .money-bill-display::before {
+  content: '💵';
+  position: absolute;
+  font-size: 48px;
+  opacity: 0.3;
+  top: 10px;
+  left: 10px;
+}
+
+.money-bill-display::after {
   content: '';
   position: absolute;
   top: 15px;

@@ -173,22 +173,27 @@ export function CreateGameScreen({ onStartGame }: CreateGameScreenProps) {
         <div className="modes-section">
           <div className="modes-grid">
             {[
-              { mode: 'подкидной' as GameMode, icon: '📋', label: 'подкидной' },
-              { mode: 'соседи' as GameMode, icon: '⇄', label: 'соседи' },
-              { mode: 'классика' as GameMode, icon: '🃏', label: 'классика' },
-              { mode: 'переводной' as GameMode, icon: '⤴', label: 'переводной' },
-              { mode: 'все' as GameMode, icon: '✕', label: 'все' },
-              { mode: 'честная' as GameMode, icon: '🤝', label: 'честная' },
-              { mode: 'ничья' as GameMode, icon: '⚊', label: 'ничья' },
+              { mode: 'подкидной' as GameMode, icon: '📋', label: 'подкидной', badge: '❤️' },
+              { mode: 'соседи' as GameMode, icon: '⇄', label: 'соседи', badge: '❤️' },
+              { mode: 'шулера' as GameMode, icon: '🎩', label: 'с шулерами', disabled: true },
+              { mode: 'классика' as GameMode, icon: '🃏', label: 'классика', badge: '❤️' },
+              { mode: 'переводной' as GameMode, icon: '⤴', label: 'переводной', badge: '❤️' },
+              { mode: 'все' as GameMode, icon: '✕', label: 'все', badge: '❤️' },
+              { mode: 'честная' as GameMode, icon: '🤝', label: 'честная', badge: '❤️' },
+              { mode: 'ничья' as GameMode, icon: '⚊', label: 'ничья', badge: '❤️' },
             ].map(item => (
               <button
                 key={item.mode}
-                className={`mode-card ${selectedModes.includes(item.mode) ? 'selected' : ''}`}
-                onClick={() => toggleMode(item.mode)}
+                className={`mode-card ${selectedModes.includes(item.mode) ? 'selected' : ''} ${item.disabled ? 'disabled' : ''}`}
+                onClick={() => !item.disabled && toggleMode(item.mode)}
+                disabled={item.disabled}
               >
+                {item.badge && !item.disabled && (
+                  <span className="mode-badge">{item.badge}</span>
+                )}
                 <span className="mode-icon">{item.icon}</span>
                 <span className="mode-label">{item.label}</span>
-                {selectedModes.includes(item.mode) && (
+                {selectedModes.includes(item.mode) && !item.disabled && (
                   <span className="mode-check">✓</span>
                 )}
               </button>

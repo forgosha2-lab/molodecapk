@@ -202,8 +202,9 @@
 }
 
 .mode-card.disabled {
-  opacity: 0.5;
+  opacity: 0.4;
   cursor: not-allowed;
+  background: #e0e0e0;
 }
 
 .mode-icon {
@@ -232,9 +233,10 @@
 
 .mode-badge {
   position: absolute;
-  top: 6px;
-  right: 6px;
+  top: 4px;
+  right: 4px;
   font-size: 14px;
+  z-index: 1;
 }
 
 .private-section {

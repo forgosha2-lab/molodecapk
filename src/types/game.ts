@@ -20,7 +20,7 @@ export interface AttackDefensePair {
   defenseCard?: Card;
 }
 
-export type GameMode = 'подкидной' | 'соседи' | 'переводной' | 'все' | 'классика' | 'честная' | 'ничья';
+export type GameMode = 'подкидной' | 'соседи' | 'переводной' | 'все' | 'классика' | 'честная' | 'ничья' | 'шулера';
 export type Speed = 'slow' | 'medium' | 'fast';
 
 export interface GameSettings {
