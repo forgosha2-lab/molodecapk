@@ -1,0 +1,42 @@
+.playing-card {
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+  transition: filter 0.2s;
+}
+
+.playing-card.draggable {
+  cursor: grab;
+}
+
+.playing-card.draggable:active {
+  cursor: grabbing;
+}
+
+.playing-card:hover {
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.4));
+}
+
+.card-sprite {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-selected-overlay {
+  position: absolute;
+  top: -4px;
+  left: -4px;
+  right: -4px;
+  bottom: -4px;
+  border: 4px solid #4caf50;
+  border-radius: 12px;
+  pointer-events: none;
+  box-shadow: 0 0 20px rgba(76, 175, 80, 0.6);
+}
+
+.playing-card.selected {
+  transform: translateY(-10px);
+}
