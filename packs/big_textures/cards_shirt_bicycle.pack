@@ -1,0 +1,516 @@
+
+cards_shirt_bicycle.png
+size: 2048, 2048
+format: RGBA8888
+filter: MipMap, Linear
+repeat: none
+bubni_
+  rotate: false
+  xy: 1550, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_10
+  rotate: false
+  xy: 1034, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_2
+  rotate: false
+  xy: 2, 1692
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_3
+  rotate: false
+  xy: 1550, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_4
+  rotate: false
+  xy: 260, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_6
+  rotate: false
+  xy: 776, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_7
+  rotate: false
+  xy: 776, 1692
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_9
+  rotate: false
+  xy: 518, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_A
+  rotate: false
+  xy: 776, 1016
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_A_en
+  rotate: false
+  xy: 776, 1016
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_J_en
+  rotate: false
+  xy: 2, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_J
+  rotate: false
+  xy: 2, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_K
+  rotate: false
+  xy: 1292, 1016
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_Q
+  rotate: false
+  xy: 518, 1016
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_Q_en
+  rotate: false
+  xy: 518, 1016
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+card_bg
+  rotate: false
+  xy: 1292, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+card_empty_place_with_swap
+  rotate: false
+  xy: 260, 1016
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_10
+  rotate: false
+  xy: 2, 1354
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_2
+  rotate: false
+  xy: 1292, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_3
+  rotate: false
+  xy: 1034, 1692
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_5
+  rotate: false
+  xy: 776, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_6
+  rotate: false
+  xy: 2, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_8
+  rotate: false
+  xy: 1034, 1354
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_J
+  rotate: false
+  xy: 518, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_J_en
+  rotate: false
+  xy: 518, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_K
+  rotate: false
+  xy: 2, 1016
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_Q_en
+  rotate: false
+  xy: 1034, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_Q
+  rotate: false
+  xy: 1034, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_2
+  rotate: false
+  xy: 260, 1354
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_4
+  rotate: false
+  xy: 1292, 1692
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_6
+  rotate: false
+  xy: 1550, 1016
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_7
+  rotate: false
+  xy: 260, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_9
+  rotate: false
+  xy: 1292, 1354
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_A
+  rotate: false
+  xy: 260, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_A_en
+  rotate: false
+  xy: 260, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_J_en
+  rotate: false
+  xy: 2, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_J
+  rotate: false
+  xy: 2, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_K
+  rotate: false
+  xy: 1292, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_Q_en
+  rotate: false
+  xy: 518, 1354
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_Q
+  rotate: false
+  xy: 518, 1354
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_
+  rotate: false
+  xy: 1550, 1354
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_10
+  rotate: false
+  xy: 518, 1692
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_2
+  rotate: false
+  xy: 776, 1354
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_4
+  rotate: false
+  xy: 1550, 1692
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_5
+  rotate: false
+  xy: 260, 1692
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_7
+  rotate: false
+  xy: 518, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_9
+  rotate: false
+  xy: 1034, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_A_en
+  rotate: false
+  xy: 776, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_A
+  rotate: false
+  xy: 776, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_K
+  rotate: false
+  xy: 1550, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_Q
+  rotate: false
+  xy: 1034, 1016
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_Q_en
+  rotate: false
+  xy: 1034, 1016
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+
+cards_shirt_bicycle2.png
+size: 2048, 1024
+format: RGBA8888
+filter: MipMap, Linear
+repeat: none
+bubni_5
+  rotate: false
+  xy: 518, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+bubni_8
+  rotate: false
+  xy: 2, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+card_red_light
+  rotate: false
+  xy: 1292, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_
+  rotate: false
+  xy: 1292, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_4
+  rotate: false
+  xy: 260, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_7
+  rotate: false
+  xy: 260, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_9
+  rotate: false
+  xy: 776, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_A_en
+  rotate: false
+  xy: 776, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+chervi_A
+  rotate: false
+  xy: 776, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_
+  rotate: false
+  xy: 518, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_10
+  rotate: false
+  xy: 1034, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_3
+  rotate: false
+  xy: 2, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_5
+  rotate: false
+  xy: 1034, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+kresti_8
+  rotate: false
+  xy: 260, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_3
+  rotate: false
+  xy: 518, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_6
+  rotate: false
+  xy: 2, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_8
+  rotate: false
+  xy: 776, 340
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_J_en
+  rotate: false
+  xy: 1550, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+piki_J
+  rotate: false
+  xy: 1550, 678
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1
+poiki_
+  rotate: false
+  xy: 1034, 2
+  size: 256, 336
+  orig: 256, 336
+  offset: 0, 0
+  index: -1

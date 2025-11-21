@@ -1,0 +1,53 @@
+
+splash.png
+size: 1024,1024
+format: RGBA8888
+filter: MipMap,Linear
+repeat: none
+background
+  rotate: false
+  xy: 2, 0
+  size: 510, 1022
+  orig: 510, 1022
+  offset: 0, 0
+  index: -1
+splash_screen
+  rotate: false
+  xy: 514, 48
+  size: 504, 974
+  orig: 504, 974
+  offset: 0, 0
+  index: -1
+
+splash2.png
+size: 1024,1024
+format: RGBA8888
+filter: MipMap,Linear
+repeat: none
+background_prem
+  rotate: false
+  xy: 2, 0
+  size: 510, 1022
+  orig: 510, 1022
+  offset: 0, 0
+  index: -1
+loading-en
+  rotate: false
+  xy: 514, 922
+  size: 344, 100
+  orig: 344, 100
+  offset: 0, 0
+  index: -1
+
+splash3.png
+size: 1024,1024
+format: RGBA8888
+filter: MipMap,Linear
+repeat: none
+bg_champ
+  rotate: false
+  xy: 2, 0
+  size: 510, 1022
+  orig: 510, 1022
+  offset: 0, 0
+  index: -1

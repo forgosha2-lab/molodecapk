@@ -1,0 +1,720 @@
+
+appTexture8888.png
+size: 1024, 1024
+format: RGBA8888
+filter: MipMap, Linear
+repeat: none
+background_reconnect_layer
+  rotate: false
+  xy: 995, 840
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+crown_small
+  rotate: false
+  xy: 964, 654
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+icon_leaderboard_dollar
+  rotate: false
+  xy: 964, 964
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_leaderboard_goblet
+  rotate: false
+  xy: 964, 844
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_leaderboard_star
+  rotate: false
+  xy: 964, 904
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+message bar
+  rotate: false
+  xy: 964, 776
+  size: 29, 66
+  split: 11, 13, 13, 13
+  orig: 29, 66
+  offset: 0, 0
+  index: -1
+message_my
+  rotate: false
+  xy: 964, 684
+  size: 30, 44
+  split: 4, 11, 21, 6
+  orig: 30, 44
+  offset: 0, 0
+  index: -1
+message_white
+  rotate: false
+  xy: 964, 730
+  size: 30, 44
+  split: 12, 5, 22, 8
+  orig: 30, 44
+  offset: 0, 0
+  index: -1
+overlay_user
+  rotate: false
+  xy: 2, 2
+  size: 960, 1020
+  orig: 960, 1020
+  offset: 0, 0
+  index: -1
+
+appTexture88882.png
+size: 1024, 1024
+format: RGBA8888
+filter: MipMap, Linear
+repeat: none
+arrow_hint
+  rotate: false
+  xy: 842, 524
+  size: 124, 248
+  orig: 124, 248
+  offset: 0, 0
+  index: -1
+arrow_hint_right
+  rotate: false
+  xy: 884, 774
+  size: 124, 248
+  orig: 124, 248
+  offset: 0, 0
+  index: -1
+bottom_game_bar
+  rotate: false
+  xy: 254, 715
+  size: 319, 73
+  split: 30, 30, 29, 0
+  pad: 30, 29, 29, 0
+  orig: 319, 73
+  offset: 0, 0
+  index: -1
+btn_medal_inactive
+  rotate: false
+  xy: 632, 158
+  size: 240, 162
+  orig: 240, 162
+  offset: 0, 0
+  index: -1
+button
+  rotate: false
+  xy: 212, 2
+  size: 310, 104
+  orig: 310, 104
+  offset: 0, 0
+  index: -1
+champ_inactive
+  rotate: false
+  xy: 842, 348
+  size: 174, 174
+  orig: 174, 174
+  offset: 0, 0
+  index: -1
+disconnect
+  rotate: false
+  xy: 626, 2
+  size: 66, 26
+  orig: 66, 26
+  offset: 0, 0
+  index: -1
+en
+  rotate: false
+  xy: 874, 128
+  size: 140, 88
+  orig: 140, 88
+  offset: 0, 0
+  index: -1
+game_check
+  rotate: false
+  xy: 524, 15
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+google-play-button
+  rotate: false
+  xy: 212, 108
+  size: 288, 137
+  orig: 288, 137
+  offset: 0, 0
+  index: -1
+hat_fool
+  rotate: false
+  xy: 632, 30
+  size: 202, 126
+  orig: 202, 126
+  offset: 0, 0
+  index: -1
+present_chat
+  rotate: false
+  xy: 2, 772
+  size: 250, 250
+  orig: 250, 250
+  offset: 0, 0
+  index: -1
+pw_light_21_
+  rotate: false
+  xy: 502, 117
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+pw_light_28_
+  rotate: false
+  xy: 874, 218
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+robo-button
+  rotate: false
+  xy: 836, 28
+  size: 181, 98
+  orig: 181, 98
+  offset: 0, 0
+  index: -1
+scroll_down
+  rotate: false
+  xy: 2, 48
+  size: 200, 20
+  orig: 200, 20
+  offset: 0, 0
+  index: -1
+scroll_up
+  rotate: false
+  xy: 2, 26
+  size: 200, 20
+  orig: 200, 20
+  offset: 0, 0
+  index: -1
+smilie_0_
+  rotate: false
+  xy: 212, 481
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_11_
+  rotate: false
+  xy: 254, 790
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_12_
+  rotate: false
+  xy: 2, 70
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_13_
+  rotate: false
+  xy: 632, 556
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_18_
+  rotate: false
+  xy: 464, 790
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_19_
+  rotate: false
+  xy: 422, 481
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_1_
+  rotate: false
+  xy: 422, 247
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_22_
+  rotate: false
+  xy: 2, 304
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_23_
+  rotate: false
+  xy: 212, 247
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_5_
+  rotate: false
+  xy: 2, 538
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_6_
+  rotate: false
+  xy: 674, 790
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_7_
+  rotate: false
+  xy: 632, 322
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+
+appTexture88883.png
+size: 1024, 1024
+format: RGBA8888
+filter: MipMap, Linear
+repeat: none
+btn_medal_bronze
+  rotate: false
+  xy: 664, 2
+  size: 240, 162
+  orig: 240, 162
+  offset: 0, 0
+  index: -1
+btn_medal_silver
+  rotate: false
+  xy: 422, 2
+  size: 240, 162
+  orig: 240, 162
+  offset: 0, 0
+  index: -1
+category_achivments
+  rotate: false
+  xy: 842, 166
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+champ_bronze
+  rotate: false
+  xy: 842, 494
+  size: 174, 174
+  orig: 174, 174
+  offset: 0, 0
+  index: -1
+champ_gold
+  rotate: false
+  xy: 842, 670
+  size: 174, 174
+  orig: 174, 174
+  offset: 0, 0
+  index: -1
+champ_silver
+  rotate: false
+  xy: 842, 846
+  size: 174, 174
+  orig: 174, 174
+  offset: 0, 0
+  index: -1
+hat_champ_sur
+  rotate: false
+  xy: 626, 192
+  size: 202, 126
+  orig: 202, 126
+  offset: 0, 0
+  index: -1
+hat_fool_surrender
+  rotate: false
+  xy: 422, 192
+  size: 202, 126
+  orig: 202, 126
+  offset: 0, 0
+  index: -1
+icon_medal
+  rotate: false
+  xy: 906, 64
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+panel9slice
+  rotate: false
+  xy: 842, 328
+  size: 164, 164
+  split: 54, 54, 54, 54
+  orig: 164, 164
+  offset: 0, 0
+  index: -1
+progress
+  rotate: false
+  xy: 322, 20
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+smilie_10_
+  rotate: false
+  xy: 632, 554
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_14_
+  rotate: false
+  xy: 2, 86
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_15_
+  rotate: false
+  xy: 212, 320
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_16_
+  rotate: false
+  xy: 632, 788
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_17_
+  rotate: false
+  xy: 632, 320
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_20_
+  rotate: false
+  xy: 422, 788
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_21_
+  rotate: false
+  xy: 422, 320
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_24_
+  rotate: false
+  xy: 2, 788
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_2_
+  rotate: false
+  xy: 2, 320
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_3_
+  rotate: false
+  xy: 212, 554
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_4_
+  rotate: false
+  xy: 422, 554
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_8_
+  rotate: false
+  xy: 2, 554
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_99_
+  rotate: false
+  xy: 212, 86
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+smilie_9_
+  rotate: false
+  xy: 212, 788
+  size: 208, 232
+  orig: 208, 232
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 252, 16
+  size: 68, 68
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+title_button
+  rotate: false
+  xy: 2, 27
+  size: 123, 57
+  split: 28, 27, 19, 21
+  pad: 27, 27, 19, 20
+  orig: 123, 57
+  offset: 0, 0
+  index: -1
+title_button_press
+  rotate: false
+  xy: 127, 27
+  size: 123, 57
+  split: 30, 29, 18, 21
+  pad: 30, 29, 17, 21
+  orig: 123, 57
+  offset: 0, 0
+  index: -1
+
+appTexture88884.png
+size: 1024, 1024
+format: RGBA8888
+filter: MipMap, Linear
+repeat: none
+az
+  rotate: false
+  xy: 386, 628
+  size: 140, 88
+  orig: 140, 88
+  offset: 0, 0
+  index: -1
+bandit
+  rotate: false
+  xy: 934, 918
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+btn_hall
+  rotate: false
+  xy: 2, 680
+  size: 240, 162
+  orig: 240, 162
+  offset: 0, 0
+  index: -1
+btn_medal_gold
+  rotate: false
+  xy: 2, 844
+  size: 240, 162
+  orig: 240, 162
+  offset: 0, 0
+  index: -1
+button_leaderboard_rating
+  rotate: false
+  xy: 610, 898
+  size: 160, 108
+  orig: 160, 108
+  offset: 0, 0
+  index: -1
+button_leaderboard_rating_press
+  rotate: false
+  xy: 2, 442
+  size: 160, 108
+  orig: 160, 108
+  offset: 0, 0
+  index: -1
+button_leaderboard_victory
+  rotate: false
+  xy: 772, 898
+  size: 160, 108
+  orig: 160, 108
+  offset: 0, 0
+  index: -1
+button_leaderboard_victory_press
+  rotate: false
+  xy: 448, 898
+  size: 160, 108
+  orig: 160, 108
+  offset: 0, 0
+  index: -1
+button_leaderboard_win
+  rotate: false
+  xy: 2, 222
+  size: 160, 108
+  orig: 160, 108
+  offset: 0, 0
+  index: -1
+button_leaderboard_win_press
+  rotate: false
+  xy: 2, 332
+  size: 160, 108
+  orig: 160, 108
+  offset: 0, 0
+  index: -1
+category_news
+  rotate: false
+  xy: 244, 718
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+coin
+  rotate: false
+  xy: 934, 828
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+credits
+  rotate: false
+  xy: 294, 408
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+crown_big
+  rotate: false
+  xy: 294, 290
+  size: 130, 116
+  orig: 130, 116
+  offset: 0, 0
+  index: -1
+de
+  rotate: false
+  xy: 206, 538
+  size: 140, 88
+  orig: 140, 88
+  offset: 0, 0
+  index: -1
+dollar
+  rotate: false
+  xy: 348, 538
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+dollar_above_the_avatar
+  rotate: false
+  xy: 448, 258
+  size: 128, 86
+  orig: 128, 86
+  offset: 0, 0
+  index: -1
+es
+  rotate: false
+  xy: 2, 2
+  size: 140, 88
+  orig: 140, 88
+  offset: 0, 0
+  index: -1
+fr
+  rotate: false
+  xy: 144, 8
+  size: 140, 88
+  orig: 140, 88
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 2, 92
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+hat_champ
+  rotate: false
+  xy: 244, 880
+  size: 202, 126
+  orig: 202, 126
+  offset: 0, 0
+  index: -1
+hat_fool_draw
+  rotate: false
+  xy: 2, 552
+  size: 202, 126
+  orig: 202, 126
+  offset: 0, 0
+  index: -1
+he
+  rotate: false
+  xy: 426, 346
+  size: 140, 88
+  orig: 140, 88
+  offset: 0, 0
+  index: -1
+hy
+  rotate: false
+  xy: 244, 628
+  size: 140, 88
+  orig: 140, 88
+  offset: 0, 0
+  index: -1
+icon_goblet
+  rotate: false
+  xy: 438, 526
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+icon_sheriff_star
+  rotate: false
+  xy: 448, 156
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+it
+  rotate: false
+  xy: 164, 188
+  size: 140, 88
+  orig: 140, 88
+  offset: 0, 0
+  index: -1
+pw_light_14_
+  rotate: false
+  xy: 164, 278
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+pw_light_7_
+  rotate: false
+  xy: 164, 408
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ru
+  rotate: false
+  xy: 132, 98
+  size: 140, 88
+  orig: 140, 88
+  offset: 0, 0
+  index: -1
+tr
+  rotate: false
+  xy: 424, 436
+  size: 140, 88
+  orig: 140, 88
+  offset: 0, 0
+  index: -1
+uk
+  rotate: false
+  xy: 306, 200
+  size: 140, 88
+  orig: 140, 88
+  offset: 0, 0
+  index: -1

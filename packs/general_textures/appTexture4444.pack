@@ -1,0 +1,2427 @@
+
+appTexture4444.png
+size: 1024, 1024
+format: RGBA8888
+filter: MipMap, Linear
+repeat: none
+answer_place
+  rotate: false
+  xy: 266, 23
+  size: 392, 108
+  orig: 392, 108
+  offset: 0, 0
+  index: -1
+ava_default
+  rotate: false
+  xy: 785, 587
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+ava_default_rounded
+  rotate: false
+  xy: 623, 587
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+ava_red_frame
+  rotate: false
+  xy: 660, 93
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+bet_line_sel
+  rotate: false
+  xy: 663, 23
+  size: 1, 12
+  orig: 1, 12
+  offset: 0, 0
+  index: -1
+btn_stretch_1_m
+  rotate: false
+  xy: 963, 231
+  size: 60, 104
+  orig: 60, 104
+  offset: 0, 0
+  index: -1
+btn_stretch_2_m
+  rotate: false
+  xy: 963, 337
+  size: 60, 104
+  orig: 60, 104
+  offset: 0, 0
+  index: -1
+bubble_highlight
+  rotate: false
+  xy: 660, 37
+  size: 102, 54
+  orig: 102, 54
+  offset: 0, 0
+  index: -1
+button_big_center
+  rotate: false
+  xy: 1003, 939
+  size: 10, 84
+  orig: 10, 84
+  offset: 0, 0
+  index: -1
+button_big_press_center
+  rotate: false
+  xy: 991, 833
+  size: 10, 84
+  orig: 10, 84
+  offset: 0, 0
+  index: -1
+button_clock
+  rotate: false
+  xy: 793, 472
+  size: 29, 29
+  orig: 29, 29
+  offset: 0, 0
+  index: -1
+button_create_left
+  rotate: false
+  xy: 947, 643
+  size: 50, 104
+  orig: 50, 104
+  offset: 0, 0
+  index: -1
+button_create_middle
+  rotate: false
+  xy: 991, 919
+  size: 10, 104
+  orig: 10, 104
+  offset: 0, 0
+  index: -1
+button_create_press_middle
+  rotate: false
+  xy: 441, 385
+  size: 10, 104
+  orig: 10, 104
+  offset: 0, 0
+  index: -1
+button_create_press_right
+  rotate: false
+  xy: 952, 19
+  size: 66, 104
+  orig: 66, 104
+  offset: 0, 0
+  index: -1
+button_create_right
+  rotate: false
+  xy: 952, 125
+  size: 66, 104
+  orig: 66, 104
+  offset: 0, 0
+  index: -1
+category_rules
+  rotate: false
+  xy: 461, 531
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+category_sharing
+  rotate: false
+  xy: 461, 369
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+center
+  rotate: false
+  xy: 1003, 853
+  size: 10, 84
+  orig: 10, 84
+  offset: 0, 0
+  index: -1
+champ_announce
+  rotate: false
+  xy: 266, 133
+  size: 174, 174
+  orig: 174, 174
+  offset: 0, 0
+  index: -1
+champ_finish
+  rotate: false
+  xy: 639, 749
+  size: 174, 174
+  orig: 174, 174
+  offset: 0, 0
+  index: -1
+champ_running
+  rotate: false
+  xy: 815, 749
+  size: 174, 174
+  orig: 174, 174
+  offset: 0, 0
+  index: -1
+create_game_nichya_off_press
+  rotate: false
+  xy: 782, 151
+  size: 168, 146
+  orig: 168, 146
+  offset: 0, 0
+  index: -1
+create_game_nichya_on
+  rotate: false
+  xy: 793, 299
+  size: 168, 142
+  orig: 168, 142
+  offset: 0, 0
+  index: -1
+create_game_variant_perevodnoi_press
+  rotate: false
+  xy: 782, 7
+  size: 168, 142
+  orig: 168, 142
+  offset: 0, 0
+  index: -1
+cursor
+  rotate: false
+  xy: 666, 23
+  size: 1, 12
+  orig: 1, 12
+  offset: 0, 0
+  index: -1
+cursor_write_msg
+  rotate: false
+  xy: 660, 23
+  size: 1, 12
+  orig: 1, 12
+  offset: 0, 0
+  index: -1
+find_game_nichya_on_press
+  rotate: false
+  xy: 623, 359
+  size: 168, 142
+  orig: 168, 142
+  offset: 0, 0
+  index: -1
+find_game_regim_chestnaia_igra
+  rotate: false
+  xy: 831, 443
+  size: 152, 142
+  orig: 152, 142
+  offset: 0, 0
+  index: -1
+find_game_variant_perevodnoi_press
+  rotate: false
+  xy: 612, 215
+  size: 168, 142
+  orig: 168, 142
+  offset: 0, 0
+  index: -1
+find_game_variant_podkidnoi_press
+  rotate: false
+  xy: 442, 221
+  size: 168, 146
+  orig: 168, 146
+  offset: 0, 0
+  index: -1
+games_controller
+  rotate: false
+  xy: 947, 610
+  size: 44, 31
+  orig: 44, 31
+  offset: 0, 0
+  index: -1
+icon_photo
+  rotate: false
+  xy: 577, 713
+  size: 44, 36
+  orig: 44, 36
+  offset: 0, 0
+  index: -1
+icon_review
+  rotate: false
+  xy: 901, 935
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+leaderboard_top_bar
+  rotate: false
+  xy: 577, 751
+  size: 60, 250
+  orig: 60, 250
+  offset: 0, 0
+  index: -1
+load_ava_place
+  rotate: false
+  xy: 259, 491
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+main_new
+  rotate: false
+  xy: 643, 925
+  size: 256, 98
+  orig: 256, 98
+  offset: 0, 0
+  index: -1
+overlay_9slice
+  rotate: false
+  xy: 259, 309
+  size: 180, 180
+  split: 60, 60, 60, 60
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+overlay_coll_deck
+  rotate: false
+  xy: 1, 287
+  size: 256, 308
+  split: 142, 38, 62, 46
+  orig: 256, 308
+  offset: 0, 0
+  index: -1
+overlay_password
+  rotate: false
+  xy: 1, 597
+  size: 254, 404
+  orig: 254, 404
+  offset: 0, 0
+  index: -1
+overlay_smilie
+  rotate: false
+  xy: 257, 693
+  size: 256, 308
+  orig: 256, 308
+  offset: 0, 0
+  index: -1
+p0_00_
+  rotate: false
+  xy: 1001, 545
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_05_
+  rotate: false
+  xy: 993, 617
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_06_
+  rotate: false
+  xy: 985, 539
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_10_
+  rotate: false
+  xy: 991, 805
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_11_
+  rotate: false
+  xy: 718, 11
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_15_
+  rotate: false
+  xy: 793, 446
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_03_
+  rotate: false
+  xy: 1009, 701
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_04_
+  rotate: false
+  xy: 985, 461
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_09_
+  rotate: false
+  xy: 1009, 805
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_13_
+  rotate: false
+  xy: 639, 163
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_14_
+  rotate: false
+  xy: 991, 779
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_15_
+  rotate: false
+  xy: 734, 11
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_00_
+  rotate: false
+  xy: 623, 163
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_01_
+  rotate: false
+  xy: 1009, 623
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_02_
+  rotate: false
+  xy: 670, 11
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_06_
+  rotate: false
+  xy: 623, 189
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_07_
+  rotate: false
+  xy: 1009, 675
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_08_
+  rotate: false
+  xy: 1001, 519
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_11_
+  rotate: false
+  xy: 1009, 779
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_12_
+  rotate: false
+  xy: 985, 513
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_00_
+  rotate: false
+  xy: 750, 11
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_04_
+  rotate: false
+  xy: 639, 189
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_05_
+  rotate: false
+  xy: 1009, 597
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_06_
+  rotate: false
+  xy: 686, 11
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_10_
+  rotate: false
+  xy: 1001, 493
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_15_
+  rotate: false
+  xy: 1009, 753
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_02_
+  rotate: false
+  xy: 639, 137
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_03_
+  rotate: false
+  xy: 991, 753
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_04_
+  rotate: false
+  xy: 766, 15
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_08_
+  rotate: false
+  xy: 764, 41
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_09_
+  rotate: false
+  xy: 993, 591
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_12_
+  rotate: false
+  xy: 764, 67
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_13_
+  rotate: false
+  xy: 1009, 649
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_14_
+  rotate: false
+  xy: 1001, 467
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_00_
+  rotate: false
+  xy: 1009, 727
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_01_
+  rotate: false
+  xy: 985, 487
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_06_
+  rotate: false
+  xy: 809, 446
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_07_
+  rotate: false
+  xy: 985, 565
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_10_
+  rotate: false
+  xy: 623, 137
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_11_
+  rotate: false
+  xy: 1009, 571
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_12_
+  rotate: false
+  xy: 702, 11
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+password_back
+  rotate: false
+  xy: 623, 503
+  size: 206, 82
+  orig: 206, 82
+  offset: 0, 0
+  index: -1
+scroll_down
+  rotate: false
+  xy: 266, 1
+  size: 200, 20
+  orig: 200, 20
+  offset: 0, 0
+  index: -1
+scroll_up
+  rotate: false
+  xy: 468, 1
+  size: 200, 20
+  orig: 200, 20
+  offset: 0, 0
+  index: -1
+shutter
+  rotate: false
+  xy: 1, 1003
+  size: 640, 20
+  orig: 640, 20
+  offset: 0, 0
+  index: -1
+slider_bubble
+  rotate: false
+  xy: 442, 144
+  size: 97, 75
+  orig: 97, 75
+  offset: 0, 0
+  index: -1
+top_panel
+  rotate: false
+  xy: 515, 699
+  size: 60, 302
+  orig: 60, 302
+  offset: 0, 0
+  index: -1
+trash_press
+  rotate: false
+  xy: 541, 133
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+video_icon
+  rotate: false
+  xy: 1, 22
+  size: 263, 263
+  orig: 263, 263
+  offset: 0, 0
+  index: -1
+white
+  rotate: false
+  xy: 1003, 831
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+
+appTexture44442.png
+size: 1024, 1024
+format: RGBA8888
+filter: MipMap, Linear
+repeat: none
+bet_line
+  rotate: false
+  xy: 1, 993
+  size: 606, 30
+  orig: 606, 30
+  offset: 0, 0
+  index: -1
+btn_stretch_1_l
+  rotate: false
+  xy: 971, 601
+  size: 43, 104
+  orig: 43, 104
+  offset: 0, 0
+  index: -1
+btn_stretch_1_r
+  rotate: false
+  xy: 971, 813
+  size: 43, 104
+  orig: 43, 104
+  offset: 0, 0
+  index: -1
+btn_stretch_2_l
+  rotate: false
+  xy: 971, 707
+  size: 43, 104
+  orig: 43, 104
+  offset: 0, 0
+  index: -1
+btn_stretch_2_r
+  rotate: false
+  xy: 971, 919
+  size: 43, 104
+  orig: 43, 104
+  offset: 0, 0
+  index: -1
+bubble
+  rotate: false
+  xy: 295, 3
+  size: 102, 54
+  orig: 102, 54
+  offset: 0, 0
+  index: -1
+button_big_press_left
+  rotate: false
+  xy: 961, 499
+  size: 50, 84
+  orig: 50, 84
+  offset: 0, 0
+  index: -1
+button_big_press_right
+  rotate: false
+  xy: 961, 327
+  size: 50, 84
+  orig: 50, 84
+  offset: 0, 0
+  index: -1
+button_copy_press
+  rotate: false
+  xy: 711, 1
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_create_press_left
+  rotate: false
+  xy: 599, 295
+  size: 50, 104
+  orig: 50, 104
+  offset: 0, 0
+  index: -1
+button_gift_red
+  rotate: false
+  xy: 891, 175
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+button_reload_press
+  rotate: false
+  xy: 831, 1
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+create_game_cards_24_
+  rotate: false
+  xy: 453, 287
+  size: 144, 112
+  orig: 144, 112
+  offset: 0, 0
+  index: -1
+create_game_cards_24_press
+  rotate: false
+  xy: 599, 63
+  size: 144, 112
+  orig: 144, 112
+  offset: 0, 0
+  index: -1
+create_game_nichya_off
+  rotate: false
+  xy: 5, 545
+  size: 168, 146
+  orig: 168, 146
+  offset: 0, 0
+  index: -1
+create_game_nichya_on_press
+  rotate: false
+  xy: 175, 549
+  size: 168, 142
+  orig: 168, 142
+  offset: 0, 0
+  index: -1
+create_game_players_2_
+  rotate: false
+  xy: 149, 137
+  size: 144, 114
+  orig: 144, 114
+  offset: 0, 0
+  index: -1
+create_game_players_2_press
+  rotate: false
+  xy: 453, 171
+  size: 144, 114
+  orig: 144, 114
+  offset: 0, 0
+  index: -1
+create_game_players_6_press
+  rotate: false
+  xy: 599, 177
+  size: 144, 114
+  orig: 144, 114
+  offset: 0, 0
+  index: -1
+create_game_podkidivaiyt_krainie
+  rotate: false
+  xy: 663, 877
+  size: 152, 146
+  orig: 152, 146
+  offset: 0, 0
+  index: -1
+create_game_podkidivaiyt_krainie_press
+  rotate: false
+  xy: 817, 729
+  size: 152, 146
+  orig: 152, 146
+  offset: 0, 0
+  index: -1
+create_game_podkidivaiyt_vse
+  rotate: false
+  xy: 817, 585
+  size: 152, 142
+  orig: 152, 142
+  offset: 0, 0
+  index: -1
+create_game_podkidivaiyt_vse_press
+  rotate: false
+  xy: 499, 401
+  size: 152, 142
+  orig: 152, 142
+  offset: 0, 0
+  index: -1
+create_game_regim_chestnaia_igra
+  rotate: false
+  xy: 345, 405
+  size: 152, 142
+  orig: 152, 142
+  offset: 0, 0
+  index: -1
+create_game_regim_chestnaia_igra_press
+  rotate: false
+  xy: 5, 257
+  size: 152, 142
+  orig: 152, 142
+  offset: 0, 0
+  index: -1
+create_game_regim_s_shulerami
+  rotate: false
+  xy: 653, 437
+  size: 152, 146
+  orig: 152, 146
+  offset: 0, 0
+  index: -1
+create_game_regim_s_shulerami_press
+  rotate: false
+  xy: 817, 877
+  size: 152, 146
+  orig: 152, 146
+  offset: 0, 0
+  index: -1
+create_game_variant_perevodnoi
+  rotate: false
+  xy: 345, 697
+  size: 168, 142
+  orig: 168, 142
+  offset: 0, 0
+  index: -1
+create_game_variant_podkidnoi
+  rotate: false
+  xy: 175, 841
+  size: 168, 146
+  orig: 168, 146
+  offset: 0, 0
+  index: -1
+create_game_variant_podkidnoi_press
+  rotate: false
+  xy: 5, 841
+  size: 168, 146
+  orig: 168, 146
+  offset: 0, 0
+  index: -1
+delimiter_for_lists
+  rotate: false
+  xy: 1, 989
+  size: 610, 2
+  orig: 610, 2
+  offset: 0, 0
+  index: -1
+delimiter_for_lists_v
+  rotate: false
+  xy: 1, 387
+  size: 2, 600
+  orig: 2, 600
+  offset: 0, 0
+  index: -1
+find_game_cards_24_
+  rotate: false
+  xy: 307, 175
+  size: 144, 112
+  orig: 144, 112
+  offset: 0, 0
+  index: -1
+find_game_cards_24_press
+  rotate: false
+  xy: 149, 23
+  size: 144, 112
+  orig: 144, 112
+  offset: 0, 0
+  index: -1
+find_game_cards_52_press
+  rotate: false
+  xy: 891, 61
+  size: 116, 112
+  orig: 116, 112
+  offset: 0, 0
+  index: -1
+find_game_nichya_off
+  rotate: false
+  xy: 175, 693
+  size: 168, 146
+  orig: 168, 146
+  offset: 0, 0
+  index: -1
+find_game_nichya_off_press
+  rotate: false
+  xy: 5, 693
+  size: 168, 146
+  orig: 168, 146
+  offset: 0, 0
+  index: -1
+find_game_nichya_on
+  rotate: false
+  xy: 175, 405
+  size: 168, 142
+  orig: 168, 142
+  offset: 0, 0
+  index: -1
+find_game_players_2_
+  rotate: false
+  xy: 307, 289
+  size: 144, 114
+  orig: 144, 114
+  offset: 0, 0
+  index: -1
+find_game_players_2_press
+  rotate: false
+  xy: 745, 61
+  size: 144, 114
+  orig: 144, 114
+  offset: 0, 0
+  index: -1
+find_game_players_6_
+  rotate: false
+  xy: 295, 59
+  size: 144, 114
+  orig: 144, 114
+  offset: 0, 0
+  index: -1
+find_game_players_6_press
+  rotate: false
+  xy: 745, 177
+  size: 144, 114
+  orig: 144, 114
+  offset: 0, 0
+  index: -1
+find_game_podkidivaiyt_krainie
+  rotate: false
+  xy: 807, 437
+  size: 152, 146
+  orig: 152, 146
+  offset: 0, 0
+  index: -1
+find_game_podkidivaiyt_krainie_press
+  rotate: false
+  xy: 663, 729
+  size: 152, 146
+  orig: 152, 146
+  offset: 0, 0
+  index: -1
+find_game_podkidivaiyt_vse
+  rotate: false
+  xy: 807, 293
+  size: 152, 142
+  orig: 152, 142
+  offset: 0, 0
+  index: -1
+find_game_podkidivaiyt_vse_press
+  rotate: false
+  xy: 653, 293
+  size: 152, 142
+  orig: 152, 142
+  offset: 0, 0
+  index: -1
+find_game_regim_chestnaia_igra_press
+  rotate: false
+  xy: 663, 585
+  size: 152, 142
+  orig: 152, 142
+  offset: 0, 0
+  index: -1
+find_game_regim_s_shulerami
+  rotate: false
+  xy: 345, 549
+  size: 152, 146
+  orig: 152, 146
+  offset: 0, 0
+  index: -1
+find_game_regim_s_shulerami_press
+  rotate: false
+  xy: 499, 545
+  size: 152, 146
+  orig: 152, 146
+  offset: 0, 0
+  index: -1
+find_game_speed_fast
+  rotate: false
+  xy: 441, 57
+  size: 144, 112
+  orig: 144, 112
+  offset: 0, 0
+  index: -1
+find_game_variant_perevodnoi
+  rotate: false
+  xy: 5, 401
+  size: 168, 142
+  orig: 168, 142
+  offset: 0, 0
+  index: -1
+find_game_variant_podkidnoi
+  rotate: false
+  xy: 345, 841
+  size: 168, 146
+  orig: 168, 146
+  offset: 0, 0
+  index: -1
+game_icon_36_
+  rotate: false
+  xy: 649, 1
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_speed_fast
+  rotate: false
+  xy: 587, 1
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+icon_friends
+  rotate: false
+  xy: 771, 1
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+main_mail
+  rotate: false
+  xy: 1, 9
+  size: 130, 98
+  orig: 130, 98
+  offset: 0, 0
+  index: -1
+p0_01_
+  rotate: false
+  xy: 609, 999
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_02_
+  rotate: false
+  xy: 1009, 145
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_03_
+  rotate: false
+  xy: 479, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_07_
+  rotate: false
+  xy: 133, 57
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_08_
+  rotate: false
+  xy: 1009, 275
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_09_
+  rotate: false
+  xy: 543, 31
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_12_
+  rotate: false
+  xy: 415, 7
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_13_
+  rotate: false
+  xy: 495, 31
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_00_
+  rotate: false
+  xy: 1009, 67
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_01_
+  rotate: false
+  xy: 527, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_05_
+  rotate: false
+  xy: 399, 33
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_06_
+  rotate: false
+  xy: 1009, 119
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_07_
+  rotate: false
+  xy: 495, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_10_
+  rotate: false
+  xy: 1009, 223
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_11_
+  rotate: false
+  xy: 463, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_03_
+  rotate: false
+  xy: 399, 7
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_04_
+  rotate: false
+  xy: 431, 31
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_05_
+  rotate: false
+  xy: 543, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_09_
+  rotate: false
+  xy: 961, 301
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_13_
+  rotate: false
+  xy: 133, 31
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_14_
+  rotate: false
+  xy: 1009, 197
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_15_
+  rotate: false
+  xy: 559, 31
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_01_
+  rotate: false
+  xy: 993, 301
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_02_
+  rotate: false
+  xy: 511, 31
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_07_
+  rotate: false
+  xy: 977, 301
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_08_
+  rotate: false
+  xy: 447, 31
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_09_
+  rotate: false
+  xy: 559, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_11_
+  rotate: false
+  xy: 415, 33
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_12_
+  rotate: false
+  xy: 1009, 93
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_13_
+  rotate: false
+  xy: 511, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_00_
+  rotate: false
+  xy: 431, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_05_
+  rotate: false
+  xy: 1009, 301
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_06_
+  rotate: false
+  xy: 527, 31
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_10_
+  rotate: false
+  xy: 463, 31
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_15_
+  rotate: false
+  xy: 625, 999
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_02_
+  rotate: false
+  xy: 133, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_03_
+  rotate: false
+  xy: 1009, 171
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_04_
+  rotate: false
+  xy: 447, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_08_
+  rotate: false
+  xy: 133, 83
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_09_
+  rotate: false
+  xy: 1009, 249
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_13_
+  rotate: false
+  xy: 641, 999
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_14_
+  rotate: false
+  xy: 479, 31
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+radio_button
+  rotate: false
+  xy: 891, 1
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_choise
+  rotate: false
+  xy: 891, 1
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+red circle
+  rotate: false
+  xy: 515, 841
+  size: 146, 146
+  orig: 146, 146
+  offset: 0, 0
+  index: -1
+right
+  rotate: false
+  xy: 961, 413
+  size: 50, 84
+  orig: 50, 84
+  offset: 0, 0
+  index: -1
+round_button
+  rotate: false
+  xy: 515, 693
+  size: 146, 146
+  orig: 146, 146
+  offset: 0, 0
+  index: -1
+round_button_cancel
+  rotate: false
+  xy: 159, 253
+  size: 146, 146
+  orig: 146, 146
+  offset: 0, 0
+  index: -1
+round_button_press
+  rotate: false
+  xy: 1, 109
+  size: 146, 146
+  orig: 146, 146
+  offset: 0, 0
+  index: -1
+select_img_press
+  rotate: false
+  xy: 951, 1
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+
+appTexture44443.png
+size: 1024, 1024
+format: RGBA8888
+filter: MipMap, Linear
+repeat: none
+ava_88x88_with_shadow
+  rotate: false
+  xy: 611, 685
+  size: 108, 108
+  orig: 108, 108
+  offset: 0, 0
+  index: -1
+ava_frame
+  rotate: false
+  xy: 767, 595
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+ava_green_frame
+  rotate: false
+  xy: 1, 315
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+ava_place_for_name
+  rotate: false
+  xy: 819, 691
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ava_red_frame0
+  rotate: false
+  xy: 1, 559
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+bottom_bar
+  rotate: false
+  xy: 477, 453
+  size: 100, 112
+  orig: 100, 112
+  offset: 0, 0
+  index: -1
+btn_clear_all_grey
+  rotate: false
+  xy: 241, 563
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+btn_clear_all_red
+  rotate: false
+  xy: 123, 445
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+button_add
+  rotate: false
+  xy: 585, 215
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+button_add_press
+  rotate: false
+  xy: 833, 277
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+button_big_left
+  rotate: false
+  xy: 939, 515
+  size: 50, 84
+  orig: 50, 84
+  offset: 0, 0
+  index: -1
+button_big_right
+  rotate: false
+  xy: 907, 429
+  size: 50, 84
+  orig: 50, 84
+  offset: 0, 0
+  index: -1
+button_cancel
+  rotate: false
+  xy: 323, 11
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_cancel_press
+  rotate: false
+  xy: 743, 95
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_check
+  rotate: false
+  xy: 563, 95
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_checkbox
+  rotate: false
+  xy: 923, 31
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_choise_press
+  rotate: false
+  xy: 679, 155
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_copy
+  rotate: false
+  xy: 419, 191
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_create_game
+  rotate: false
+  xy: 1, 1
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+button_create_game_press
+  rotate: false
+  xy: 797, 339
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+button_free
+  rotate: false
+  xy: 619, 155
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_gift_asset_grey
+  rotate: false
+  xy: 123, 563
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+button_gift_asset_red
+  rotate: false
+  xy: 123, 327
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+button_gift_collection_grey
+  rotate: false
+  xy: 119, 81
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+button_gift_collection_red
+  rotate: false
+  xy: 1, 81
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+button_gift_grey
+  rotate: false
+  xy: 241, 445
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+button_mail
+  rotate: false
+  xy: 623, 95
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_mail_press
+  rotate: false
+  xy: 359, 191
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_mail_red
+  rotate: false
+  xy: 683, 95
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_next
+  rotate: false
+  xy: 739, 155
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_next_press
+  rotate: false
+  xy: 503, 95
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_plus
+  rotate: false
+  xy: 623, 35
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_plus_press
+  rotate: false
+  xy: 803, 95
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_private_games
+  rotate: false
+  xy: 717, 339
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+button_private_games_press
+  rotate: false
+  xy: 161, 1
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+button_profile
+  rotate: false
+  xy: 81, 1
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+button_profile_press
+  rotate: false
+  xy: 477, 373
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+button_reload
+  rotate: false
+  xy: 503, 35
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_search_games
+  rotate: false
+  xy: 637, 339
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+button_search_games_press
+  rotate: false
+  xy: 557, 339
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+button_search_grey
+  rotate: false
+  xy: 743, 35
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_search_red
+  rotate: false
+  xy: 559, 155
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_shop
+  rotate: false
+  xy: 683, 35
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_spam_grey
+  rotate: false
+  xy: 319, 131
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+button_spam_red
+  rotate: false
+  xy: 239, 209
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+cancel_enable
+  rotate: false
+  xy: 241, 31
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+cancel_press
+  rotate: false
+  xy: 359, 251
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+create_game_cards_36_
+  rotate: false
+  xy: 399, 795
+  size: 118, 112
+  orig: 118, 112
+  offset: 0, 0
+  index: -1
+create_game_cards_36_press
+  rotate: false
+  xy: 759, 795
+  size: 118, 112
+  orig: 118, 112
+  offset: 0, 0
+  index: -1
+create_game_cards_52_
+  rotate: false
+  xy: 147, 797
+  size: 130, 112
+  orig: 130, 112
+  offset: 0, 0
+  index: -1
+create_game_cards_52_press
+  rotate: false
+  xy: 289, 911
+  size: 130, 112
+  orig: 130, 112
+  offset: 0, 0
+  index: -1
+create_game_players_3_
+  rotate: false
+  xy: 661, 909
+  size: 118, 114
+  orig: 118, 114
+  offset: 0, 0
+  index: -1
+create_game_players_3_press
+  rotate: false
+  xy: 541, 909
+  size: 118, 114
+  orig: 118, 114
+  offset: 0, 0
+  index: -1
+create_game_players_4_
+  rotate: false
+  xy: 359, 565
+  size: 116, 114
+  orig: 116, 114
+  offset: 0, 0
+  index: -1
+create_game_players_4_press
+  rotate: false
+  xy: 121, 199
+  size: 116, 114
+  orig: 116, 114
+  offset: 0, 0
+  index: -1
+create_game_players_5_
+  rotate: false
+  xy: 901, 909
+  size: 118, 114
+  orig: 118, 114
+  offset: 0, 0
+  index: -1
+create_game_players_5_press
+  rotate: false
+  xy: 421, 909
+  size: 118, 114
+  orig: 118, 114
+  offset: 0, 0
+  index: -1
+create_game_players_6_
+  rotate: false
+  xy: 1, 909
+  size: 144, 114
+  orig: 144, 114
+  offset: 0, 0
+  index: -1
+create_game_speed_fast
+  rotate: false
+  xy: 147, 911
+  size: 140, 112
+  orig: 140, 112
+  offset: 0, 0
+  index: -1
+create_game_speed_fast_press
+  rotate: false
+  xy: 1, 681
+  size: 140, 112
+  orig: 140, 112
+  offset: 0, 0
+  index: -1
+create_game_speed_normal
+  rotate: false
+  xy: 477, 567
+  size: 108, 112
+  orig: 108, 112
+  offset: 0, 0
+  index: -1
+create_game_speed_normal_press
+  rotate: false
+  xy: 143, 681
+  size: 108, 112
+  orig: 108, 112
+  offset: 0, 0
+  index: -1
+download_dw
+  rotate: false
+  xy: 957, 331
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+download_up
+  rotate: false
+  xy: 799, 155
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+expected_player
+  rotate: false
+  xy: 1, 437
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+find_game_cards_36_
+  rotate: false
+  xy: 519, 795
+  size: 118, 112
+  orig: 118, 112
+  offset: 0, 0
+  index: -1
+find_game_cards_36_press
+  rotate: false
+  xy: 279, 797
+  size: 118, 112
+  orig: 118, 112
+  offset: 0, 0
+  index: -1
+find_game_cards_52_
+  rotate: false
+  xy: 493, 681
+  size: 116, 112
+  orig: 116, 112
+  offset: 0, 0
+  index: -1
+find_game_players_3_
+  rotate: false
+  xy: 1, 199
+  size: 118, 114
+  orig: 118, 114
+  offset: 0, 0
+  index: -1
+find_game_players_3_press
+  rotate: false
+  xy: 253, 681
+  size: 118, 114
+  orig: 118, 114
+  offset: 0, 0
+  index: -1
+find_game_players_4_
+  rotate: false
+  xy: 241, 329
+  size: 116, 114
+  orig: 116, 114
+  offset: 0, 0
+  index: -1
+find_game_players_4_press
+  rotate: false
+  xy: 359, 449
+  size: 116, 114
+  orig: 116, 114
+  offset: 0, 0
+  index: -1
+find_game_players_5_
+  rotate: false
+  xy: 781, 909
+  size: 118, 114
+  orig: 118, 114
+  offset: 0, 0
+  index: -1
+find_game_players_5_press
+  rotate: false
+  xy: 879, 793
+  size: 118, 114
+  orig: 118, 114
+  offset: 0, 0
+  index: -1
+find_game_speed_fast_press
+  rotate: false
+  xy: 1, 795
+  size: 144, 112
+  orig: 144, 112
+  offset: 0, 0
+  index: -1
+find_game_speed_normal
+  rotate: false
+  xy: 373, 681
+  size: 118, 112
+  orig: 118, 112
+  offset: 0, 0
+  index: -1
+find_game_speed_normal_press
+  rotate: false
+  xy: 639, 795
+  size: 118, 112
+  orig: 118, 112
+  offset: 0, 0
+  index: -1
+game_button_add_red
+  rotate: false
+  xy: 803, 35
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+game_button_cancel
+  rotate: false
+  xy: 895, 235
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+game_button_cancel_press
+  rotate: false
+  xy: 499, 155
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+game_button_invite_press_right
+  rotate: false
+  xy: 237, 113
+  size: 80, 84
+  orig: 80, 84
+  offset: 0, 0
+  index: -1
+game_button_invite_right
+  rotate: false
+  xy: 743, 419
+  size: 80, 84
+  orig: 80, 84
+  offset: 0, 0
+  index: -1
+game_button_red_check
+  rotate: false
+  xy: 383, 11
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+game_icon_24_
+  rotate: false
+  xy: 895, 295
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_52_
+  rotate: false
+  xy: 877, 357
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_bandit
+  rotate: false
+  xy: 709, 277
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_chestnaia_igra
+  rotate: false
+  xy: 709, 215
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_dollar
+  rotate: false
+  xy: 523, 215
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_lock
+  rotate: false
+  xy: 833, 215
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_man
+  rotate: false
+  xy: 959, 453
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_nichya_off
+  rotate: false
+  xy: 523, 277
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_nichya_on
+  rotate: false
+  xy: 771, 215
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_perevodnoi_durak
+  rotate: false
+  xy: 585, 277
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_podkidivanie_ot_vseh
+  rotate: false
+  xy: 647, 215
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_podkidivanie_po_sosednim
+  rotate: false
+  xy: 959, 391
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_podkidnoi_durak
+  rotate: false
+  xy: 771, 277
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+game_icon_speed_normal
+  rotate: false
+  xy: 647, 277
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+help_enable
+  rotate: false
+  xy: 661, 419
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+help_press
+  rotate: false
+  xy: 441, 251
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+icon_achivments
+  rotate: false
+  xy: 299, 209
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_alerd
+  rotate: false
+  xy: 863, 55
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_assets
+  rotate: false
+  xy: 383, 71
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_facebook
+  rotate: false
+  xy: 767, 505
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+icon_games
+  rotate: false
+  xy: 241, 269
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_ok
+  rotate: false
+  xy: 857, 601
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+icon_quick_game
+  rotate: false
+  xy: 895, 175
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_rules
+  rotate: false
+  xy: 379, 131
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_settings
+  rotate: false
+  xy: 923, 91
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_sharing
+  rotate: false
+  xy: 863, 115
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_telegram
+  rotate: false
+  xy: 677, 595
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+icon_tour
+  rotate: false
+  xy: 323, 71
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_tour_stage_current
+  rotate: false
+  xy: 443, 11
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_tour_stage_no_passed
+  rotate: false
+  xy: 957, 271
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_tour_stage_passed
+  rotate: false
+  xy: 563, 35
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_tour_stage_path
+  rotate: false
+  xy: 443, 71
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_tour_stage_path_v
+  rotate: false
+  xy: 439, 131
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_twitter
+  rotate: false
+  xy: 921, 703
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+icon_viber
+  rotate: false
+  xy: 587, 501
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+icon_vk
+  rotate: false
+  xy: 677, 505
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+icon_whatsapp
+  rotate: false
+  xy: 587, 591
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+left
+  rotate: false
+  xy: 947, 617
+  size: 50, 84
+  orig: 50, 84
+  offset: 0, 0
+  index: -1
+newmsg_place
+  rotate: false
+  xy: 721, 685
+  size: 96, 108
+  orig: 96, 108
+  offset: 0, 0
+  index: -1
+p0_04_
+  rotate: false
+  xy: 301, 277
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p0_14_
+  rotate: false
+  xy: 301, 303
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_02_
+  rotate: false
+  xy: 479, 199
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_08_
+  rotate: false
+  xy: 317, 303
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p1_12_
+  rotate: false
+  xy: 859, 189
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p2_10_
+  rotate: false
+  xy: 257, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_03_
+  rotate: false
+  xy: 241, 5
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p3_14_
+  rotate: false
+  xy: 495, 225
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_01_
+  rotate: false
+  xy: 983, 125
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_07_
+  rotate: false
+  xy: 479, 225
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p4_11_
+  rotate: false
+  xy: 999, 883
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_05_
+  rotate: false
+  xy: 999, 857
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+p5_15_
+  rotate: false
+  xy: 557, 427
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+radio_button_check
+  rotate: false
+  xy: 955, 151
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+roller_in_square
+  rotate: false
+  xy: 359, 333
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+select_img
+  rotate: false
+  xy: 955, 211
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+trash_enable
+  rotate: false
+  xy: 579, 419
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+unlock_private_game_press_right
+  rotate: false
+  xy: 825, 419
+  size: 80, 84
+  orig: 80, 84
+  offset: 0, 0
+  index: -1
+unlock_private_game_right
+  rotate: false
+  xy: 857, 515
+  size: 80, 84
+  orig: 80, 84
+  offset: 0, 0
+  index: -1
+
+appTexture44444.png
+size: 512, 64
+format: RGBA8888
+filter: MipMap, Linear
+repeat: none
+button_mail_grey
+  rotate: false
+  xy: 121, 1
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+game_button_add_red_press
+  rotate: false
+  xy: 61, 1
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_leaderboards
+  rotate: false
+  xy: 181, 1
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_news
+  rotate: false
+  xy: 241, 1
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
+icon_tour_stage_path_corner
+  rotate: false
+  xy: 1, 1
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1
